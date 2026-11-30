@@ -23,6 +23,12 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 9. Select the Line tool and draw the required projections as shown in the given diagram.
 10. Finish the sketch and use the Extrude command to complete the final 3D model.
 
+<img width="977" height="818" alt="image" src="https://github.com/user-attachments/assets/363e28b8-107a-4fab-9627-91b4cf563958" />
+
+ <img width="1330" height="868" alt="image" src="https://github.com/user-attachments/assets/7897ccbe-461f-44ff-96e8-b063329d04de" />
+
+<img width="1328" height="828" alt="image" src="https://github.com/user-attachments/assets/d02be4f1-df35-4304-9011-8d032cfcf41a" />
+
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
